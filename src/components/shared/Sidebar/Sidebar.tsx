@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
+  Activity,
   LayoutDashboard,
   LayoutGrid,
   UserCheck,
@@ -18,6 +19,7 @@ const DASHBOARD_LINKS = [
   { href: "/my-dashboard", label: "My Dashboard", icon: UserCheck },
   { href: "/custom-dashboard", label: "Custom Dashboard", icon: LayoutGrid },
   { href: "/user-management/dashboard-maker", label: "Dashboard Maker", icon: ShieldCheck },
+  { href: "/activity-log", label: "Activity Log", icon: Activity },
 ] as const;
 
 export function getActiveSidebarHref(pathname: string): string {
