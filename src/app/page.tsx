@@ -1,5 +1,10 @@
-import { ClimateDashboard } from "@/components/dashboard/ClimateDashboard";
+import { DashboardShell } from "@/components/shared/Sidebar/DashboardShell";
+import { HrmOrgDashboard } from "@/components/modules/Hrm/Dashboard/HrmOrgDashboard";
 
 export default function HomePage() {
-  return <ClimateDashboard />;
+  return (
+    <DashboardShell>
+      <HrmOrgDashboard />
+    </DashboardShell>
+  );
 }

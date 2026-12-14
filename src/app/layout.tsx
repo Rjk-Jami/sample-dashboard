@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { ShellProvider } from "@/store/useShellStore";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Atmosphere · Multi-Theme Glassmorphic Climate Dashboard",
+  title: "Pakiza HRIS · Glassmorphic HRM & Custom Dashboard Suite",
   description:
-    "Interactive glassmorphism climate & analytics dashboard with switchable color themes, climate clock, anomaly timelines, rankings, and varied data visualizations.",
+    "Multi-theme glassmorphism HRIS platform featuring 30 HRM domains, Custom Dashboard Maker, Self-Service My Dashboard, and multi-chart analytics.",
 };
 
 export default function RootLayout({
@@ -14,7 +15,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <body>{children}</body>
+      <body>
+        <ShellProvider>{children}</ShellProvider>
+      </body>
     </html>
   );
 }
